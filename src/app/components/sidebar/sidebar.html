@@ -1,0 +1,47 @@
+<div class="sidebar">
+
+  <!-- Upload Section -->
+  <h3>📤 Upload Documents</h3>
+
+  <div class="upload-box">
+    <p>Drag and drop files here</p>
+    <input type="file" (change)="onFileSelect($event)">
+  </div>
+
+  <button class="upload-btn">⬆ Upload Files</button>
+
+  <!-- Files -->
+  <h4>📂 Files</h4>
+
+  <div *ngFor="let file of uploadedFiles; let i = index" class="file-item">
+    <span>{{ file }}</span>
+    <button class="deletemark" (click)="deleteFile(i)">✕</button>
+  </div>
+
+  <hr>
+
+  <!-- Chat Section -->
+  <h3>💬 Chats</h3>
+
+  <button (click)="newChat()">➕ New Chat</button>
+  <!-- <button (click)="clearChat()">🧹 Clear Current Chat</button> -->
+<button (click)="clearAllChats()">🗑 Clear All</button>
+
+  <div class="chat-list">
+
+  <div *ngFor="let c of chats" class="chat-item">
+    <span (click)="openChat(c.chat_id)">
+  {{ c.title }}
+</span>
+<div class="del-renm-btn">
+  <button class="delete-btn"(click)="deleteChat(c.chat_id); $event.stopPropagation()">
+    ❌
+  </button>
+
+  <button class="rename-btn"
+      (click)="renameChat(c); $event.stopPropagation()">✏️</button>
+</div></div>
+ 
+  </div>
+
+</div>

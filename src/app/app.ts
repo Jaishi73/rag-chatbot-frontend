@@ -1,12 +1,24 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { SidebarComponent  } from './components/sidebar/sidebar';
+import { ChatComponent  } from './components/chat/chat';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [SidebarComponent, ChatComponent ],
+  template: `
+    <div class="layout">
+      <app-sidebar></app-sidebar>
+      <app-chat></app-chat>
+    </div>
+  `,
+  styles: [`
+    .layout {
+      display: flex;
+      height: 100vh;   /* 🔥 IMPORTANT */
+      width: 100%;
+      background: #f5f7fb;
+    }
+  `]
 })
-export class App {
-  protected readonly title = signal('rag-chatbot-ui');
-}
+export class App {}

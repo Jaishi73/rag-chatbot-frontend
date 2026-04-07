@@ -1,0 +1,21 @@
+<div class="message" [ngClass]="message.role">
+
+  <div class="bubble">
+
+    <!-- {{ message.content }} -->
+<div [innerHTML]="formattedContent"></div>
+    <!-- Cache + Time -->
+    <div class="meta" *ngIf="message.cache_status">
+      {{ message.cache_status }} ({{ message.response_time }} sec)
+    </div>
+
+    <!-- Sources -->
+    <div class="sources" *ngIf="message.sources">
+      <div *ngFor="let s of message.sources">
+        {{ s.source }} (chunk {{ s.chunk_index }})
+      </div>
+    </div>
+
+  </div>
+
+</div>

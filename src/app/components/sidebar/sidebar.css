@@ -1,0 +1,163 @@
+.sidebar {
+  width: 280px;
+  background: #f1f3f6;
+  height: 100vh;
+  padding: 16px;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+/* Section Titles */
+.sidebar h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Upload Box */
+.upload-box {
+  border: 2px dashed #d6d9de;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  background: #d0e3f5;
+  margin-bottom: 10px;
+}
+
+/* Upload Button */
+.upload-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #102C63;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  background: #0597F2;
+}
+
+
+/* File list */
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.file-item:hover {
+  background: #d0e3f5;
+}
+
+/* Chat buttons */
+.sidebar button {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #102C63;
+  cursor: pointer;
+  color: white;
+}
+
+.sidebar button:hover {
+  background: #0597F2;
+}
+
+/* Chat list */
+.chat-list div {
+  padding: 4px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.chat-list div:hover {
+  background: #d0e3f5 ;
+}
+
+.chat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.chat-item:hover {
+  background: #e9edf3;
+}
+
+/* .delete-btn {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  min-height: 22px;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: red;
+  margin-left: 8px;
+} */
+
+/* 🔥 FIXED DELETE BUTTON */
+.delete-btn {
+  width: 28px !important;
+  height: 28px !important;
+
+  min-width: 28px;
+  min-height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 12px;
+
+  border: none;
+  border-radius:14px !important;
+
+  background: #d0e3f5 !important;
+  color: #888; 
+
+  cursor: pointer;
+
+  margin-left: 8px;
+  padding: 0;   /* 🔥 remove default padding */
+}
+
+/* Hover */
+.delete-btn:hover {
+  background: #102C63 !important;
+  color: red;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+}
+
+.rename-btn {
+   width: 28px !important;
+  height: 28px !important;
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 28px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+   margin-left: 8px;
+  padding: 0;
+}
+
+.del-renm-btn{
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}

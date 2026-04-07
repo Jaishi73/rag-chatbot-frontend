@@ -1,0 +1,78 @@
+.message {
+  display: flex;
+  margin: 12px 0;
+}
+
+/* USER MESSAGE */
+.message.user {
+  justify-content: flex-end;
+}
+
+.user .bubble {
+  background: #0597F2;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 12px;
+  max-width: 60%;
+}
+
+/* ASSISTANT MESSAGE */
+.message.assistant {
+  justify-content: flex-start;
+}
+
+.assistant .bubble {
+  background: #d0e3f5;
+  border: 1px solid #e5e7eb;
+  padding: 12px 16px;
+  border-radius: 12px;
+  max-width: 60%;
+  color: black;
+}
+
+/* Meta info */
+.meta {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Sources */
+.sources {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #374151;
+}
+
+.bubble {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* Paragraph spacing */
+.bubble p {
+  margin: 8px 0;
+}
+
+/* Lists */
+.bubble ul,
+.bubble ol {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+/* List items */
+.bubble li {
+  margin-bottom: 6px;
+}
+
+/* Bold */
+.bubble strong {
+  font-weight: 600;
+}
+
+/* Headings */
+.bubble h1, .bubble h2, .bubble h3 {
+  margin-top: 10px;
+  margin-bottom: 6px;
+}

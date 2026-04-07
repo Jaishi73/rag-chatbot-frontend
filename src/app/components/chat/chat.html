@@ -1,0 +1,17 @@
+<div class="chat-container">
+
+  <h2>🤖 AI Chatbot (RAG)</h2>
+  <p>Ask questions based on your documents</p>
+
+  <!-- Messages -->
+  <div class="messages" #scrollContainer>
+    <app-message *ngFor="let m of messages" [message]="m"></app-message>
+  </div>
+
+  <!-- Input -->
+  <div class="input-box">
+    <input [(ngModel)]="inputText" placeholder="Type your question..." (keydown.enter)="sendMessage(); $event.preventDefault()"/>
+    <button (click)="sendMessage()">↑</button>
+  </div>
+
+</div>
